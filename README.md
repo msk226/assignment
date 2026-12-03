@@ -99,3 +99,5 @@ flutter run
 ├── PROMPT.md        # AI 프롬프트 기록
 └── README.md        # 프로젝트 메인 문서
 ```
+
+<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/assignment.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/assignment/)</p>
